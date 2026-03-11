@@ -1,0 +1,268 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+body{
+    scroll-behavior: smooth;
+    font-family: "Poppins",Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.nav {
+font-size: 18px;
+font-family: Verdana, Geneva, Tahoma, sans-serif;
+display: flex;
+margin: 0;
+top: 0;
+left: 0;
+right: 0;
+position: fixed;
+justify-content: right;
+gap: 5px;
+width: 100%;
+align-items: center;
+height: 100px;
+background-color: black;
+box-shadow: 2px 2px 5px 6px whitesmoke;
+
+z-index: 100; /* Increased to ensure it is above other elements */
+}
+.nav .image1{
+    position: fixed;
+    left:20px;
+    height: 100px;
+    
+    
+}
+.nav-items{
+    margin-right: 30px;
+    
+}
+.nav-items a{
+    text-decoration: none;
+    color:white;
+}
+
+.main{
+    margin: 0;
+    top: 0;
+    left: 0;
+    right: 0;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 18px;
+    position: relative;
+    top:100px;
+    display: flex;
+    height: 500px;
+    width: 100%;
+    background-color: #e2e3e5;
+    
+}
+.content{
+   
+    margin: 70px;
+    /* border: 1px solid black; */
+    width: 400px;
+
+}
+.content2{
+    margin: 70px;
+    width:auto;
+    height: auto;
+    background-repeat: no-repeat;
+}
+.content button{
+    height: 50px;
+    width: 200px;
+    border-radius: 40px;
+    color: white;
+    background-color: rgb(251, 9, 55);
+    border: none;
+    font-size: 16px;
+}
+section{
+    position: relative;
+    top:130px;
+    /* width:100%; */
+    height: auto;
+    /* border: 1px solid black; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+section p{
+    font-size: 35px;
+    font-weight: bold;
+
+}  
+
+.section2 span{
+    font-size: 20px;
+    font-weight: bold;
+
+}  
+
+.section2{
+    position: relative;
+    top:70px;
+    /* width: 200px; */
+    height: auto;
+    border: 0px solid black;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    gap: 30px;
+    margin: 50px;
+}
+.section2 div{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 200px;
+    height: 200px;
+    border: 0px solid black;
+    border-radius: 3px;
+    box-shadow: 2px 3px 5px 5px lightgray;
+
+}
+
+.section2 .centered {
+display: flex;
+flex-direction: column; /* Stack image and text */
+align-items: center;    /* Center horizontally */
+justify-content: center; /* Center vertically */
+text-align: center;
+}
+.section2 .centered:hover{
+    cursor: pointer;
+    scale: 1.05;
+}
+
+.static{
+position: relative;
+top:100px;
+width: auto;
+height: auto;
+/* border: 1px solid black; */
+margin: 50px;
+
+}
+
+.brand{
+    position: relative;
+    top:50px;
+    width:auto;
+    height: auto;
+    border: 0px solid black;
+}
+
+.brand {
+    font-size: 32px;
+    font-weight: bold;
+}
+.logo{
+    
+    display: flex;
+    flex-direction: row;
+    gap: 50px;
+   
+    /* height: auto; */
+    border: 0px solid black;
+    margin: 50px;
+    flex-wrap: wrap;
+    
+    
+}
+
+.logo div{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 180px;
+    height: 200px;
+    border: 0px solid black;
+    border-radius: 3px;
+    box-shadow: 2px 3px 5px 5px lightgray;
+   
+}
+.logo_car img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: cover; 
+}
+.logo_car:hover{
+    cursor: pointer;
+    scale: 1.1;
+}
+.ser_name {
+    display: flex;
+    justify-content: center; /* Align items to extreme ends */
+}
+
+.ser_name p {
+    font-size: 35px;
+    font-weight: bold;
+    
+}
+
+
+
+
+.service{
+    display: flex;
+    flex-direction: row;
+    gap: 50px;
+    border: 0px solid black;
+    /* margin: 50px; */
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.service div{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 500px;
+    height:auto ;
+    border: 0px solid black;
+    border-radius: 3px;
+    box-shadow: 2px 3px 5px 5px lightgray;
+}
+.photo img{
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: cover;
+}
+.photo:hover{
+    cursor: pointer;
+    scale: 1.05;
+}
+.log{
+            width:auto;
+            height: 30px;
+            color:white;
+            font-size: 15px;
+            background-color: red;
+            border: none;
+            border-radius: 3px;
+}
+.log:hover{
+    background-color: rgb(237, 4, 4);
+    cursor: pointer;
+}
+.gallary{
+    display: flex;
+    justify-self: end;
+    margin-right: 30px;
+    
+}
+.gallary p{
+    font-size: 20px;
+}
+.gallary a{
+    text-decoration: none;
+    color: black;
+}
+
+.footer {
+    text-align: center;
+    padding: 20px;
+    background-color: black;
+    color: #fff;
+}
